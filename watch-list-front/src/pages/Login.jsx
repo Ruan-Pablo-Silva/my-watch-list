@@ -1,14 +1,23 @@
 import React, { useState } from "react";
+import { login } from "../services/authService";
 
 const Login = () => {
     const [email, setEmail] = useState("");
     const [password, setPassword] = useState("");
 
-    const handleSubmit = (e) => {
+    const handleSubmit = async (e) => {
         e.preventDefault();
         console.log("Email:", email);
         console.log("Password:", password);
-        // Add your login logic here
+        
+        try {
+            const data = await login(email, password);
+            console.log("Login successful:", data);
+        } catch (error) {
+            console.error("Login failed:", error);
+        }
+        setEmail("");
+        setPassword("");
     };
 
     return (

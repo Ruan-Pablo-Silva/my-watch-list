@@ -1,0 +1,14 @@
+{
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Spring Boot-WatchListApplication<watchList>",
+            "request": "launch",
+            "cwd": "${workspaceFolder}",
+            "mainClass": "com.myWatchList.watchList.WatchListApplication",
+            "projectName": "watchList",
+            "args": "",
+            "envFile": "${workspaceFolder}/.env"
+        }
+    ]
+}
