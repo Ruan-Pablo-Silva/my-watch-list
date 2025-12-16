@@ -1,3 +1,4 @@
+// Moved to a "helpers" folder for better organization.
 const TOKEN_KEY = "authToken";
 
 export const setToken = (token) => {

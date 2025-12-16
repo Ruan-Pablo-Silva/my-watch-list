@@ -1,7 +1,8 @@
-// front/src/pages/ProfilePage.jsx
+// front/src/pages/user/ProfilePage.jsx
 import { removeToken, getToken } from "../utils/token.js";
 
-export default function Profile() {
+
+export default function ProfilePage() {
   const handleLogout = () => {
     removeToken();
     window.location.href = "/login";

@@ -1,3 +1,4 @@
+// Moved to a "services" folder for better organization.
 import axios from "axios";
 import { setToken } from "../utils/token";
 

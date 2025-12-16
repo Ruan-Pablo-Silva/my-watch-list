@@ -1,8 +1,11 @@
 import React, { useState } from "react";
 import { login } from "../services/authService";
 import { useNavigate } from "react-router-dom";
+import sherloc from '../assets/sherloc.png';
 
-const Login = () => {
+// Moved to the "pages" folder for better organization.
+
+const LoginPage = () => {
     const [email, setEmail] = useState("");
     const [password, setPassword] = useState("");
     const navigate = useNavigate();
@@ -11,8 +14,8 @@ const Login = () => {
         e.preventDefault();
         try {
             const data = await login(email, password);
-        
-            if(data) {
+
+            if (data) {
                 navigate("/profile");
             }
         } catch (error) {
@@ -23,8 +26,15 @@ const Login = () => {
     };
 
     return (
-        <div className="flex items-center justify-center min-h-screen ">
-            <div className="w-full max-w-md p-8 space-y-6 bg-white rounded shadow-md">
+    <div>
+        <img 
+        src={sherloc} 
+        alt="sherloc"
+        className="absolute bottom-0 right-0 w-[500vw] max-w-[600px] h-auto object-contain opacity-90"
+        />
+
+        <div className="flex items-center justify-center min-h-screen">
+            <div className="w-full max-w-md p-8 space-y-6 bg-[#fff200] rounded shadow-md rounded-2xl ">
                 <h2 className="text-2xl font-bold text-center text-gray-800">Login</h2>
                 <form onSubmit={handleSubmit} className="space-y-4">
                     <div>
@@ -70,7 +80,9 @@ const Login = () => {
                 </p>
             </div>
         </div>
+    </div>
+
     );
 };
 
-export default Login;
+export default LoginPage;

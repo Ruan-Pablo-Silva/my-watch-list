@@ -1,3 +1,42 @@
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
+
+/* Optional custom CSS variablesfor dynamic theming */
+:root {
+  --brand-primary: #646cff;
+  --brand-secondary: #61dafb;
+}
+
+/* custom global classes */ 
+.link {
+  @apply text-blue-600 hover:text-blue-400 transition-colors;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+
+}
+
+
+@layer base {
+    body {
+      @apply bg-globalBg;
+    }
+  }
+  
+
+/* main colors i'll use in the project 
+/* #FF7A00*/
+
+/* #fff200*/
+
+/* #FF4F00*/
+
+/* #1E1E1E*/
+
+/* #F4B860*/
+
+/* #E8572D*/

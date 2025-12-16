@@ -1,3 +1,4 @@
+// Moved to the "routes" folder for better organization.
 import { Navigate } from "react-router-dom";
 import { getToken } from "../utils/token.js"; 
 

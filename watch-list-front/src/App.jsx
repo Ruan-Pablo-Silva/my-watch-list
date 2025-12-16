@@ -1,8 +1,8 @@
 import './App.css'
 import { Navigate, Route, Routes } from 'react-router-dom';
-import LoginPage from "./pages/Login.jsx";
-import ProfilePage from "./pages/Profile.jsx";
-import ProtectedRoute from "./components/ProtectedRoutes.jsx";
+import LoginPage from './pages/LoginPage.jsx';
+import ProtectedRoute from './components/ProtectedRoutes.jsx';
+import ProfilePage from './pages/ProfilePage.jsx';
 
 function App() {
   return (

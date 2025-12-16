@@ -5,7 +5,11 @@ module.exports = {
     "./src/**/*.{js,jsx,ts,tsx}",
   ],
   theme: {
-    extend: {},
+    extend: {
+      colors: {
+        globalBg: '#1E1E1E',
+      },
+    },
   },
   plugins: [],
 }

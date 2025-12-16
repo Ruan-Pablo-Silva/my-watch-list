@@ -1,3 +1,4 @@
+// Moved to a "helpers" folder for better organization.
 import axios from 'axios';
 
 const UtilServices = {
